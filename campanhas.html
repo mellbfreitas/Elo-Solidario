@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elo Solidário</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+    <header>
+        <nav class="menu">
+            <a href="#" class="logo">Elo Solidário
+                <img src="Círculo de Mãos com Coração.png" alt="logo elo solidário">
+            </a>
+
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="campanhas.html">Campanhas</a></li>
+                <li><a href="pontos.html">Pontos de ajuda</a></li>
+                 <li><a href="sobre.html">Sobre</a></li>
+            </ul>
+
+            <div class="menu-botoes">
+                <a href="login.html" class="entrar">Entrar</a>
+                <a href="cadastro-usuario.html" class="cadastrar">cadastrar-se</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- APRESENTAÇÃO -->
+        <section class="campanhas-apresentacao">
+
+            <span class="subtitulo">SOLIDARIEDADE QUE TRANSFORMA</span>
+
+            <h1>Encontre uma campanha</h1>
+
+            <p>
+                Existem muitas formas de ajudar. Descubra campanhas,
+                conheça as necessidades e faça parte dessa corrente
+                de solidariedade.
+            </p>
+
+        </section>
+
+
+        <!-- PESQUISA E FILTROS -->
+<section class="busca-campanhas">
+
+    <div class="campo-pesquisa">
+
+        <input
+            type="text"
+            id="pesquisa-campanha"
+            placeholder="Pesquise pelo nome de uma campanha..."
+        >
+
+        <button type="button" id="botao-pesquisar">
+            Pesquisar
+        </button>
+
+    </div>
+
+    <div class="filtros-campanhas">
+
+        <span>Filtrar por categoria:</span>
+
+        <button type="button" class="filtro ativo" data-filtro="todas">Todas</button>
+        <button type="button" class="filtro" data-filtro="alimentos">Alimentos</button>
+        <button type="button" class="filtro" data-filtro="roupas">Roupas</button>
+        <button type="button" class="filtro" data-filtro="água">Água</button>
+        <button type="button" class="filtro" data-filtro="higiene">Higiene</button>
+
+    </div>
+
+</section>
+
+        <!-- LISTA DE CAMPANHAS -->
+        <section class="lista-campanhas">
+
+            <div class="titulo-campanhas">
+
+                <div>
+                    <span class="subtitulo">FAÇA PARTE DESSA CORRENTE</span>
+                    <h2>Campanhas disponíveis</h2>
+                    <p>Conheça algumas iniciativas que precisam da sua ajuda.</p>
+                </div>
+
+            </div>
+
+
+            <div class="campanhas-cards">
+                <p id="mensagem-vazia" style="display: none;">Nenhuma campanha encontrada. Tente outra pesquisa ou categoria.</p>
+
+                <!-- CAMPANHA 1 -->
+                <div class="card-campanha" data-categoria="alimentos água higiene">
+
+                    <img src="elo3.jfif"
+                         alt="Doações de alimentos">
+
+                    <div class="info-campanha">
+
+                        <span class="urgencia alta">URGÊNCIA ALTA</span>
+
+                        <h3>Ajude famílias afetadas pelas enchentes</h3>
+
+                        <p>
+                            Arrecadação de alimentos, água e produtos
+                            de higiene para famílias em situação de
+                            vulnerabilidade.
+                        </p>
+
+                        <span class="localizacao">Vila Velha - ES</span>
+
+                        <a href="campanha1.html" class="botao-campanha">
+                            Ver campanha
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CAMPANHA 2 -->
+                <div class="card-campanha" data-categoria="roupas">  
+                    <img src="elo5.jfif"
+                         alt="Doação de roupas">
+
+                    <div class="info-campanha">
+
+                        <span class="urgencia media">URGÊNCIA MÉDIA</span>
+
+                        <h3>Inverno solidário</h3>
+
+                        <p>
+                            Campanha de arrecadação de roupas,
+                            cobertores e agasalhos para pessoas
+                            que precisam de proteção contra o frio.
+                        </p>
+
+                        <span class="localizacao">Vitória - ES</span>
+
+                        <a href="campanha2.html" class="botao-campanha">
+                            Ver campanha
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CAMPANHA 3 -->
+                <div class="card-campanha" data-categoria="água">
+
+                    <img src="elo7.jfif"
+                         alt="Doação de água potável">
+
+                    <div class="info-campanha">
+
+                        <span class="urgencia alta">URGÊNCIA ALTA</span>
+
+                        <h3>Água para todos</h3>
+
+                        <p>
+                            Mobilização para arrecadar água potável
+                            e atender comunidades que enfrentam
+                            dificuldades de abastecimento.
+                        </p>
+
+                        <span class="localizacao">Serra - ES</span>
+
+                        <a href="campanha3.html" class="botao-campanha">
+                            Ver campanha
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+    
+
+
+
+
+    <footer class="rodape">
+
+    <div class="rodape-conteudo">
+
+        <!-- NAVEGAÇÃO -->
+        <div class="rodape-coluna">
+            <h3>Navegação</h3>
+
+            <a href="index.html">Início</a>
+            <a href="sobre.html">Sobre nós</a>
+            <a href="campanhas.html">Campanhas</a>
+            <a href="pontos.html">Pontos de apoio</a>
+        </div>
+
+
+        <!-- LOGO E NOME -->
+        <div class="rodape-logo">
+
+            <img src="Círculo de Mãos com Coração.png" alt="Logo elo solidário">
+
+            <h2>Elo Solidário</h2>
+
+            <p>
+                Conectando solidariedade e esperança
+                para transformar vidas.
+            </p>
+
+        </div>
+
+
+        <!-- PARTICIPE -->
+        <div class="rodape-coluna participe">
+            <h3>Participe</h3>
+
+            <a href="cadastro.html">Quero ajudar</a>
+            <a href="doacao.html">Fazer uma doação</a>
+            <a href="cadastro-usuario.html">Cadastrar</a>
+            <a href="login.html">Entrar</a>
+        </div>
+
+    </div>
+
+
+    <!-- COPYRIGHT -->
+    <div class="rodape-final">
+        <p>© 2026 DOA+ — Todos os direitos reservados.</p>
+    </div>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

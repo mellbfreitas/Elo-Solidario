@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Quero ajudar | Elo Solidário</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="menu">
+
+            <a href="index.html" class="logo">
+                Elo Solidário
+                <img src="Círculo de Mãos com Coração.png" alt="Logo Elo Solidário">
+            </a>
+
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="campanhas.html">Campanhas</a></li>
+                <li><a href="pontos.html">Pontos de ajuda</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+            </ul>
+
+            <div class="menu-botoes">
+                <a href="login.html" class="entrar">Entrar</a>
+                <a href="cadastro-usuario.html" class="cadastrar">Cadastrar-se</a>
+            </div>
+
+        </nav>
+    </header>
+
+
+    <main>
+
+        <section class="cadastro-apresentacao">
+
+            <span class="subtitulo">FAÇA PARTE DESSA CORRENTE</span>
+
+            <h1>Quero ajudar</h1>
+
+            <p>
+                Preencha seus dados para participar de uma campanha
+                e contribuir com quem precisa.
+            </p>
+
+        </section>
+
+
+        <section class="formulario-container">
+
+            <div class="formulario-cadastro">
+
+                <h2>Seus dados</h2>
+
+                <p class="texto-formulario">
+                    Informe seus dados para que possamos entrar em
+                    contato sobre sua participação.
+                </p>
+
+
+                <form action="confirmacao.html" method="get">
+
+                    <div class="campo-formulario">
+                        <label for="nome">Nome completo</label>
+
+                        <input
+                            type="text"
+                            id="nome"
+                            name="nome"
+                            placeholder="Digite seu nome completo"
+                            required
+                        >
+                    </div>
+
+
+                    <div class="linha-formulario">
+
+                        <div class="campo-formulario">
+                            <label for="email">E-mail</label>
+
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                placeholder="Digite seu e-mail"
+                                required
+                            >
+                        </div>
+
+
+                        <div class="campo-formulario">
+                            <label for="telefone">Telefone</label>
+
+                            <input
+                                type="tel"
+                                id="telefone"
+                                name="telefone"
+                                placeholder="(00) 00000-0000"
+                                required
+                            >
+                        </div>
+
+                    </div>
+
+
+                    <div class="campo-formulario">
+
+                        <label for="ajuda">
+                            Como você deseja ajudar?
+                        </label>
+
+                        <select id="ajuda" name="ajuda" required>
+
+                            <option value="">
+                                Selecione uma opção
+                            </option>
+
+                            <option value="doacao">
+                                Fazer uma doação
+                            </option>
+
+                            <option value="voluntario">
+                                Ser voluntário
+                            </option>
+
+                            <option value="divulgar">
+                                Divulgar a campanha
+                            </option>
+
+                            <option value="outro">
+                                Outra forma de ajudar
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="campo-formulario">
+
+                        <label for="mensagem">
+                            Observação
+                        </label>
+
+                        <textarea
+                            id="mensagem"
+                            name="mensagem"
+                            rows="5"
+                            placeholder="Conte, se quiser, como você gostaria de contribuir..."
+                        ></textarea>
+
+                    </div>
+
+
+                    <div class="botoes-formulario">
+
+                        <a href="campanha1.html" class="voltar-formulario">
+                            ← Voltar para a campanha
+                        </a>
+
+                        <button type="submit" class="botao-confirmar">
+                            Confirmar
+                        </button>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer class="rodape">
+
+        <div class="rodape-conteudo">
+
+            <div class="rodape-coluna">
+
+                <h3>Navegação</h3>
+
+                <a href="index.html">Início</a>
+                <a href="sobre.html">Sobre nós</a>
+                <a href="campanhas.html">Campanhas</a>
+                <a href="pontos.html">Pontos de ajuda</a>
+
+            </div>
+
+
+            <div class="rodape-logo">
+
+                <img
+                    src="Círculo de Mãos com Coração.png"
+                    alt="Logo Elo Solidário"
+                >
+
+                <h2>Elo Solidário</h2>
+
+                <p>
+                    Conectando solidariedade e esperança
+                    para transformar vidas.
+                </p>
+
+            </div>
+
+
+            <div class="rodape-coluna participe">
+
+                <h3>Participe</h3>
+
+                <a href="cadastro.html">Quero ajudar</a>
+                <a href="doacao.html">Fazer uma doação</a>
+                <a href="cadastro-usuario.html">Cadastrar</a>
+                <a href="login.html">Entrar</a>
+
+            </div>
+
+        </div>
+
+
+        <div class="rodape-final">
+
+            <p>
+                © 2026 Elo Solidário — Todos os direitos reservados.
+            </p>
+
+        </div>
+
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Fazer uma doação | Elo Solidário</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="menu">
+
+            <a href="index.html" class="logo">
+                Elo Solidário
+                <img src="Círculo de Mãos com Coração.png" alt="Logo Elo Solidário">
+            </a>
+
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="campanhas.html">Campanhas</a></li>
+                <li><a href="pontos.html">Pontos de ajuda</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+            </ul>
+
+            <div class="menu-botoes">
+                <a href="login.html" class="entrar">Entrar</a>
+                <a href="cadastro-usuario.html" class="cadastrar">Cadastrar-se</a>
+            </div>
+
+        </nav>
+    </header>
+
+
+    <main>
+
+        <section class="cadastro-apresentacao">
+
+            <span class="subtitulo">SUA DOAÇÃO FAZ A DIFERENÇA</span>
+
+            <h1>Quero fazer uma doação</h1>
+
+            <p>
+                Informe os dados da sua doação para ajudar a campanha
+                e contribuir com quem precisa.
+            </p>
+
+        </section>
+
+
+        <section class="formulario-container">
+
+            <div class="formulario-cadastro">
+
+                <h2>Dados da doação</h2>
+
+                <p class="texto-formulario">
+                    Preencha as informações abaixo para registrarmos
+                    sua contribuição.
+                </p>
+
+
+                <form action="confirmacao.html" method="get">
+
+                    <div class="campo-formulario">
+
+                        <label for="nome">
+                            Nome completo
+                        </label>
+
+                        <input
+                            type="text"
+                            id="nome"
+                            name="nome"
+                            placeholder="Digite seu nome completo"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="linha-formulario">
+
+                        <div class="campo-formulario">
+
+                            <label for="email">
+                                E-mail
+                            </label>
+
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                placeholder="Digite seu e-mail"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="campo-formulario">
+
+                            <label for="telefone">
+                                Telefone
+                            </label>
+
+                            <input
+                                type="tel"
+                                id="telefone"
+                                name="telefone"
+                                placeholder="(00) 00000-0000"
+                                required
+                            >
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="campo-formulario">
+
+                        <label for="item">
+                            O que deseja doar?
+                        </label>
+
+                        <select id="item" name="item" required>
+
+                            <option value="">
+                                Selecione o item
+                            </option>
+
+                            <option value="alimentos">
+                                Alimentos
+                            </option>
+
+                            <option value="agua">
+                                Água potável
+                            </option>
+
+                            <option value="higiene">
+                                Produtos de higiene
+                            </option>
+
+                            <option value="roupas">
+                                Roupas
+                            </option>
+
+                            <option value="cobertores">
+                                Cobertores e agasalhos
+                            </option>
+
+                            <option value="outro">
+                                Outro
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="campo-formulario">
+
+                        <label for="quantidade">
+                            Quantidade
+                        </label>
+
+                        <input
+                            type="number"
+                            id="quantidade"
+                            name="quantidade"
+                            min="1"
+                            placeholder="Informe a quantidade"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="campo-formulario">
+
+                        <label for="entrega">
+                            Como pretende entregar?
+                        </label>
+
+                        <select id="entrega" name="entrega" required>
+
+                            <option value="">
+                                Selecione uma opção
+                            </option>
+
+                            <option value="ponto">
+                                Entregar em um ponto de apoio
+                            </option>
+
+                            <option value="campanha">
+                                Entregar no local da campanha
+                            </option>
+
+                            <option value="combinar">
+                                Combinar entrega com a organização
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="campo-formulario">
+
+                        <label for="observacao">
+                            Observação
+                        </label>
+
+                        <textarea
+                            id="observacao"
+                            name="observacao"
+                            rows="5"
+                            placeholder="Adicione alguma informação sobre sua doação..."
+                        ></textarea>
+
+                    </div>
+
+
+                    <div class="botoes-formulario">
+
+                        <a
+                            href="campanha1.html"
+                            class="voltar-formulario"
+                        >
+                            ← Voltar para a campanha
+                        </a>
+
+
+                        <button
+                            type="submit"
+                            class="botao-confirmar"
+                        >
+                            Confirmar doação
+                        </button>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer class="rodape">
+
+        <div class="rodape-conteudo">
+
+            <div class="rodape-coluna">
+
+                <h3>Navegação</h3>
+
+                <a href="index.html">Início</a>
+                <a href="sobre.html">Sobre nós</a>
+                <a href="campanhas.html">Campanhas</a>
+                <a href="pontos.html">Pontos de ajuda</a>
+
+            </div>
+
+
+            <div class="rodape-logo">
+
+                <img
+                    src="Círculo de Mãos com Coração.png"
+                    alt="Logo Elo Solidário"
+                >
+
+                <h2>Elo Solidário</h2>
+
+                <p>
+                    Conectando solidariedade e esperança
+                    para transformar vidas.
+                </p>
+
+            </div>
+
+
+            <div class="rodape-coluna participe">
+
+                <h3>Participe</h3>
+
+                <a href="cadastro.html">Quero ajudar</a>
+                <a href="doacao.html">Fazer uma doação</a>
+                <a href="cadastro-usuario.html">Cadastrar</a>
+                <a href="login.html">Entrar</a>
+
+            </div>
+
+        </div>
+
+
+        <div class="rodape-final">
+
+            <p>
+                © 2026 Elo Solidário — Todos os direitos reservados.
+            </p>
+
+        </div>
+
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
